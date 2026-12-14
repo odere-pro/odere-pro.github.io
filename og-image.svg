@@ -18,7 +18,7 @@
   <rect width="1200" height="630" fill="url(#glow)"/>
 
   <!-- eyebrow pill -->
-  <rect x="80" y="120" width="486" height="48" rx="24" fill="none" stroke="#322e29" stroke-width="1.5"/>
+  <rect x="80" y="120" width="676" height="48" rx="24" fill="none" stroke="#322e29" stroke-width="1.5"/>
   <text x="105" y="152" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="3" fill="#2bbd96">FORWARD DEPLOYED AI ENGINEER · FOUNDER</text>
 
   <!-- name -->
@@ -28,7 +28,7 @@
   <text x="80" y="360" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="url(#accent)">I build AI agents for the Software 3.0 era</text>
 
   <!-- sub -->
-  <text x="80" y="430" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#9a9183">Claude Code plugins · Multi-agent orchestration · Cloud &amp; AWS</text>
+  <text x="80" y="430" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#9a9183">Claude Code plugins · Multi-agent orchestration · Local-first AI</text>
 
   <!-- bottom bar -->
   <rect x="80" y="520" width="1040" height="2" fill="#322e29"/>
