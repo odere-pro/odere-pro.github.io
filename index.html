@@ -46,8 +46,7 @@
     "sameAs": [
       "https://github.com/odere-pro",
       "https://www.linkedin.com/in/oleksander-derechei",
-      "https://medium.com/@odere.pub",
-      "https://www.npmjs.com/package/@odere-pro/agentline"
+      "https://medium.com/@odere.pub"
     ]
   }
   </script>
@@ -324,7 +323,7 @@
           <div class="stat"><div class="n" id="statContrib">1.8k+</div><div class="l" data-i18n="stat.contrib">Contributions / year</div></div>
           <div class="stat"><div class="n">10+</div><div class="l" data-i18n="stat.medium">Medium articles</div></div>
           <div class="stat"><div class="n" id="statStreak">13</div><div class="l" data-i18n="stat.streak">Day GitHub streak</div></div>
-          <div class="stat"><div class="n">9</div><div class="l" data-i18n="stat.projects">Open-source projects</div></div>
+          <div class="stat"><div class="n">5</div><div class="l" data-i18n="stat.projects">Open-source projects</div></div>
         </div>
       </div>
     </section>
@@ -333,70 +332,42 @@
     <section id="projects">
       <div class="wrap">
         <h2 class="section-title" data-i18n="proj.title">Featured projects</h2>
-        <p class="section-sub" data-i18n="proj.sub">Open-source agent tooling, AI apps, and guides for the Software 3.0 era.</p>
+        <p class="section-sub" data-i18n="proj.sub">Open-source agent tooling, local-first AI apps, and references for the Software 3.0 era.</p>
         <div class="grid">
 
           <article class="card">
-            <h3><a href="https://github.com/odere-pro/claude-aws-architect" target="_blank" rel="noopener">claude-aws-architect</a></h3>
-            <p data-i18n="proj.aws">Turns a feature brief into a Well-Architected AWS system — requirements, architecture, IaC, cost, security, observability. A 5-agent pipeline with 6 MCP servers and 34 validation gates that grounds every decision in live AWS docs, so the output is production-defensible, not hallucinated.</p>
-            <div class="tags"><span class="tag">Shell</span><span class="tag">AWS CDK</span><span class="tag">MCP</span><span class="tag">D2</span></div>
-            <div class="links"><a href="https://github.com/odere-pro/claude-aws-architect" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a></div>
+            <h3><a href="https://github.com/odere-pro/ocr-reader" target="_blank" rel="noopener">ocr-reader</a></h3>
+            <p data-i18n="proj.ocr">Turns any bank statement — CSV, Excel, PDF, scans, photos, MT940, OFX, CAMT.053 — into one verified standard report, fully offline. Code reads what it can, a local model reads the rest, and balance-chain gates flag anything that doesn't add up. Python library, CLI, REST API and MCP server; no document leaves your machine.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">MCP</span><span class="tag">Ollama</span></div>
+            <div class="links"><a href="https://github.com/odere-pro/ocr-reader" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a></div>
           </article>
 
           <article class="card">
-            <h3><a href="https://github.com/odere-pro/accessibility-booster" target="_blank" rel="noopener">accessibility-booster</a></h3>
-            <p data-i18n="proj.a11y">94.8% of top sites fail basic accessibility. This drops an AI layer onto any page at runtime — six toggles (AI alt text, plain language, audio, captions, translation, AAA contrast) plus a screen-reader simulation — taking a failing page to WCAG AAA with zero redesign. Claude Vision + Web Speech, live demo.</p>
-            <div class="tags"><span class="tag">Claude Vision</span><span class="tag">Vite</span><span class="tag">WCAG AAA</span></div>
-            <div class="links"><a href="https://github.com/odere-pro/accessibility-booster" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a><a href="https://odere-pro.github.io/accessibility-booster/" target="_blank" rel="noopener" data-i18n="link.site">Site →</a></div>
+            <h3><a href="https://github.com/odere-pro/agentic-dev-kit" target="_blank" rel="noopener">agentic-dev-kit</a></h3>
+            <p data-i18n="proj.adk">A Claude Code marketplace of six plugins and two agent teams for working with AI coding agents: PII-guard hooks, regulation checks, house rules and lints, a model-gateway guard, an eval kit, and team-build — a role team (PM, EM, developer, QA, privacy officer) that works a task file until no task is open.</p>
+            <div class="tags"><span class="tag">Claude Code</span><span class="tag">Plugins</span><span class="tag">Agent teams</span><span class="tag">Python</span></div>
+            <div class="links"><a href="https://github.com/odere-pro/agentic-dev-kit" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a></div>
           </article>
 
           <article class="card">
-            <h3><a href="https://github.com/odere-pro/claude-oop-excellence" target="_blank" rel="noopener">claude-oop-excellence</a></h3>
-            <p data-i18n="proj.oop">Audits any codebase in any language for God Classes, Anemic Models, and Feature Envy, then ships gated, test-verified refactors toward GoF patterns — never touching code that fails your own tests. Principle-based detection over a 102-entity glossary (45 smells + 57 patterns).</p>
-            <div class="tags"><span class="tag">Claude Code</span><span class="tag">OOP</span><span class="tag">Refactoring</span></div>
-            <div class="links"><a href="https://github.com/odere-pro/claude-oop-excellence" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a><a href="https://odere-pro.github.io/claude-oop-excellence/" target="_blank" rel="noopener" data-i18n="link.site">Site →</a></div>
+            <h3><a href="https://github.com/odere-pro/acme-reference-check" target="_blank" rel="noopener">acme-reference-check</a></h3>
+            <p data-i18n="proj.referral">Reads a draft GP referral and the patient record, then lists the elements the receiving unit needs but the referral lacks — each with its evidence. Rules in code decide what is required; a local model finds exact quotes and code verifies every one. The GP always decides. Synthetic FHIR R4 data only.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">FHIR R4</span><span class="tag">Ollama</span><span class="tag">Healthcare</span></div>
+            <div class="links"><a href="https://github.com/odere-pro/acme-reference-check" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a><a href="https://odere-pro.github.io/acme-reference-check/" target="_blank" rel="noopener" data-i18n="link.site">Site →</a></div>
           </article>
 
           <article class="card">
-            <h3><a href="https://github.com/odere-pro/claude-agentline" target="_blank" rel="noopener">claude-agentline</a></h3>
-            <p data-i18n="proj.agentline">A fast, themeable statusline that surfaces git, tokens, context window, and rate limits in Claude Code at a glance — 38 widgets, a live TUI editor, zero network on the hot path. Shipped on npm and installed with one command.</p>
-            <div class="tags"><span class="tag">TypeScript</span><span class="tag">Node</span><span class="tag">CLI</span><span class="tag">npm</span></div>
-            <div class="links"><a href="https://github.com/odere-pro/claude-agentline" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a><a href="https://odere-pro.github.io/claude-agentline/" target="_blank" rel="noopener" data-i18n="link.site">Site →</a><a href="https://www.npmjs.com/package/@odere-pro/agentline" target="_blank" rel="noopener">npm →</a></div>
+            <h3><a href="https://github.com/odere-pro/weekly-engineering-digest-agent" target="_blank" rel="noopener">weekly-engineering-digest-agent</a></h3>
+            <p data-i18n="proj.digest">A weekly digest of the 3–5 AI and platform engineering releases that matter to your team. Reads RSS feeds and GitHub releases, drops the hype, then writes, checks and delivers to Markdown, HTML, email or Slack. Runs entirely on local Ollama — feed text is untrusted, every link must come from a collected item, $0 per run.</p>
+            <div class="tags"><span class="tag">TypeScript</span><span class="tag">Node</span><span class="tag">Ollama</span><span class="tag">RSS</span></div>
+            <div class="links"><a href="https://github.com/odere-pro/weekly-engineering-digest-agent" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a></div>
           </article>
 
           <article class="card">
-            <h3><a href="https://github.com/odere-pro/inclusivity-booster" target="_blank" rel="noopener">inclusivity-booster</a></h3>
-            <p data-i18n="proj.inclusivity">One article, every audience: AI reshapes the same content by age, language, gender, and format on demand, so writing meets each reader where they are. A Svelte 5 + Claude API product with a live demo.</p>
-            <div class="tags"><span class="tag">Svelte 5</span><span class="tag">Claude API</span><span class="tag">Tailwind</span></div>
-            <div class="links"><a href="https://github.com/odere-pro/inclusivity-booster" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a><a href="https://odere-pro.github.io/inclusivity-booster/" target="_blank" rel="noopener" data-i18n="link.site">Site →</a></div>
-          </article>
-
-          <article class="card">
-            <h3><a href="https://github.com/odere-pro/claude-wiki-pages-plugin" target="_blank" rel="noopener">claude-wiki-pages-plugin</a></h3>
-            <p data-i18n="proj.wiki">Turns Karpathy's LLM reading list into an operable, agent-driven knowledge base in Obsidian — a four-layer, hook-enforced agent stack with multi-agent orchestration that keeps every generated page provenance-tracked and current.</p>
-            <div class="tags"><span class="tag">TypeScript</span><span class="tag">Agents</span><span class="tag">Obsidian</span></div>
-            <div class="links"><a href="https://github.com/odere-pro/claude-wiki-pages-plugin" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a><a href="https://odere-pro.github.io/claude-wiki-pages-plugin/" target="_blank" rel="noopener" data-i18n="link.site">Site →</a></div>
-          </article>
-
-          <article class="card">
-            <h3><a href="https://github.com/odere-pro/claude-calibration" target="_blank" rel="noopener">claude-calibration</a></h3>
-            <p data-i18n="proj.calibration">Treats your AI coding setup as a system to be tuned: an evaluate → plan → calibrate → re-evaluate loop that finds what's misconfigured, fixes it, then scaffolds enforcement — a hook, rule, or wrapper skill — so the same failure can't recur.</p>
-            <div class="tags"><span class="tag">Shell</span><span class="tag">Multi-agent</span><span class="tag">Evaluation</span></div>
-            <div class="links"><a href="https://github.com/odere-pro/claude-calibration" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a><a href="https://odere-pro.github.io/claude-calibration/" target="_blank" rel="noopener" data-i18n="link.site">Site →</a></div>
-          </article>
-
-          <article class="card">
-            <h3><a href="https://github.com/odere-pro/claude-software-3-0-marketplace" target="_blank" rel="noopener">claude-software-3-0-marketplace</a></h3>
-            <p data-i18n="proj.marketplace">The home of the whole stack — a Claude Code marketplace distributing every plugin I ship under @odere-pro. Add it once, install any tool individually, and browse the catalog with live search. One ecosystem, versioned and maintained.</p>
-            <div class="tags"><span class="tag">Claude Code</span><span class="tag">Marketplace</span><span class="tag">Plugins</span></div>
-            <div class="links"><a href="https://github.com/odere-pro/claude-software-3-0-marketplace" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a><a href="https://odere-pro.github.io/claude-software-3-0-marketplace/" target="_blank" rel="noopener" data-i18n="link.site">Site →</a></div>
-          </article>
-
-          <article class="card">
-            <h3><a href="https://github.com/odere-pro/sdlc-factory-guide" target="_blank" rel="noopener">sdlc-factory-guide</a></h3>
-            <p data-i18n="proj.sdlc">The playbook behind the rest of this work: an 8-part field guide for taking teams from ad-hoc AI prompting to a disciplined, production-grade agentic workflow — rules, context, verification, cost control, team standards. Inspired by Karpathy's Software 3.0; read in 11 languages.</p>
-            <div class="tags"><span class="tag">Agentic SDLC</span><span class="tag">Software 3.0</span><span class="tag">Docs</span></div>
-            <div class="links"><a href="https://github.com/odere-pro/sdlc-factory-guide" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a><a href="https://odere-pro.github.io/sdlc-factory-guide/" target="_blank" rel="noopener" data-i18n="link.site">Site →</a></div>
+            <h3><a href="https://github.com/odere-pro/software-design-atlas" target="_blank" rel="noopener">software-design-atlas</a></h3>
+            <p data-i18n="proj.atlas">A cross-linked reference of 448 pages — 255 design patterns, 41 case studies, 45 hazards, 36 principles and cloud capabilities — where every page answers the same questions in the same order and links its neighbours with typed relationships. Search by symptom, browse offline.</p>
+            <div class="tags"><span class="tag">Astro</span><span class="tag">TypeScript</span><span class="tag">MDX</span></div>
+            <div class="links"><a href="https://github.com/odere-pro/software-design-atlas" target="_blank" rel="noopener" data-i18n="link.repo">Repository →</a><a href="https://odere-pro.github.io/software-design-atlas/" target="_blank" rel="noopener" data-i18n="link.site">Site →</a></div>
           </article>
 
         </div>
@@ -417,11 +388,7 @@
           agent is driving.
         </p>
         <p data-i18n-html="about.p2">
-          I ship in the open. The <strong>odere-pro</strong> stack spans a published npm
-          CLI and a Claude Code plugin marketplace — claude-aws-architect alone runs
-          5 agents, 6 MCP servers, and 34 validation gates, grounding every claim against
-          AWS docs. As a founder, I turn agent-native tooling into products teams depend
-          on — moving fast without trading away reliability.
+          I ship in the open. The <strong>odere-pro</strong> stack centres on agentic-dev-kit — a Claude Code marketplace of plugins and agent teams for privacy, regulation, evals and delivery — and local-first agents like ocr-reader and the engineering digest that run on your own machine behind deterministic gates. As a founder, I turn agent-native tooling into products teams depend on — moving fast without trading away reliability.
         </p>
         <div class="pills">
           <span class="pill" data-i18n="pill.agents">AI Agents</span>
@@ -445,7 +412,6 @@
           <a class="btn btn-primary" href="https://www.linkedin.com/in/oleksander-derechei" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn btn-ghost" href="https://github.com/odere-pro" target="_blank" rel="noopener">GitHub</a>
           <a class="btn btn-ghost" href="https://medium.com/@odere.pub" target="_blank" rel="noopener">Medium</a>
-          <a class="btn btn-ghost" href="https://www.npmjs.com/package/@odere-pro/agentline" target="_blank" rel="noopener">npm</a>
         </div>
       </div>
     </section>
@@ -479,16 +445,12 @@
           "stat.streak": "Day GitHub streak",
           "stat.projects": "Open-source projects",
           "proj.title": "Featured projects",
-          "proj.sub": "Open-source agent tooling, AI apps, and guides for the Software 3.0 era.",
-          "proj.aws": "Turns a feature brief into a Well-Architected AWS system — requirements, architecture, IaC, cost, security, observability. A 5-agent pipeline with 6 MCP servers and 34 validation gates that grounds every decision in live AWS docs, so the output is production-defensible, not hallucinated.",
-          "proj.agentline": "A fast, themeable statusline that surfaces git, tokens, context window, and rate limits in Claude Code at a glance — 38 widgets, a live TUI editor, zero network on the hot path. Shipped on npm and installed with one command.",
-          "proj.calibration": "Treats your AI coding setup as a system to be tuned: an evaluate → plan → calibrate → re-evaluate loop that finds what's misconfigured, fixes it, then scaffolds enforcement — a hook, rule, or wrapper skill — so the same failure can't recur.",
-          "proj.wiki": "Turns Karpathy's LLM reading list into an operable, agent-driven knowledge base in Obsidian — a four-layer, hook-enforced agent stack with multi-agent orchestration that keeps every generated page provenance-tracked and current.",
-          "proj.marketplace": "The home of the whole stack — a Claude Code marketplace distributing every plugin I ship under @odere-pro. Add it once, install any tool individually, and browse the catalog with live search. One ecosystem, versioned and maintained.",
-          "proj.oop": "Audits any codebase in any language for God Classes, Anemic Models, and Feature Envy, then ships gated, test-verified refactors toward GoF patterns — never touching code that fails your own tests. Principle-based detection over a 102-entity glossary (45 smells + 57 patterns).",
-          "proj.a11y": "94.8% of top sites fail basic accessibility. This drops an AI layer onto any page at runtime — six toggles (AI alt text, plain language, audio, captions, translation, AAA contrast) plus a screen-reader simulation — taking a failing page to WCAG AAA with zero redesign. Claude Vision + Web Speech, live demo.",
-          "proj.inclusivity": "One article, every audience: AI reshapes the same content by age, language, gender, and format on demand, so writing meets each reader where they are. A Svelte 5 + Claude API product with a live demo.",
-          "proj.sdlc": "The playbook behind the rest of this work: an 8-part field guide for taking teams from ad-hoc AI prompting to a disciplined, production-grade agentic workflow — rules, context, verification, cost control, team standards. Inspired by Karpathy's Software 3.0; read in 11 languages.",
+          "proj.sub": "Open-source agent tooling, local-first AI apps, and references for the Software 3.0 era.",
+          "proj.ocr": "Turns any bank statement — CSV, Excel, PDF, scans, photos, MT940, OFX, CAMT.053 — into one verified standard report, fully offline. Code reads what it can, a local model reads the rest, and balance-chain gates flag anything that doesn't add up. Python library, CLI, REST API and MCP server; no document leaves your machine.",
+          "proj.adk": "A Claude Code marketplace of six plugins and two agent teams for working with AI coding agents: PII-guard hooks, regulation checks, house rules and lints, a model-gateway guard, an eval kit, and team-build — a role team (PM, EM, developer, QA, privacy officer) that works a task file until no task is open.",
+          "proj.referral": "Reads a draft GP referral and the patient record, then lists the elements the receiving unit needs but the referral lacks — each with its evidence. Rules in code decide what is required; a local model finds exact quotes and code verifies every one. The GP always decides. Synthetic FHIR R4 data only.",
+          "proj.digest": "A weekly digest of the 3–5 AI and platform engineering releases that matter to your team. Reads RSS feeds and GitHub releases, drops the hype, then writes, checks and delivers to Markdown, HTML, email or Slack. Runs entirely on local Ollama — feed text is untrusted, every link must come from a collected item, $0 per run.",
+          "proj.atlas": "A cross-linked reference of 448 pages — 255 design patterns, 41 case studies, 45 hazards, 36 principles and cloud capabilities — where every page answers the same questions in the same order and links its neighbours with typed relationships. Search by symptom, browse offline.",
           "search.placeholder": "Search projects…",
           "search.none": "No projects match your search.",
           "link.repo": "Repository →",
@@ -496,7 +458,7 @@
           "about.title": "About",
           "about.sub": "From prototype to production.",
           "about.p1": "I'm a <strong>forward deployed AI engineer</strong> — I embed with the problem, take agents from prototype to production, and build the plugins, multi-agent systems, and cloud infrastructure that keep them reliable at scale. The primary user is increasingly an LLM, so I design for it: stable contracts, prose-for-agents docs, and deterministic gates that hold whether a human or an agent is driving.",
-          "about.p2": "I ship in the open. The <strong>odere-pro</strong> stack spans a published npm CLI and a Claude Code plugin marketplace — claude-aws-architect alone runs 5 agents, 6 MCP servers, and 34 validation gates, grounding every claim against AWS docs. As a founder, I turn agent-native tooling into products teams depend on — moving fast without trading away reliability.",
+          "about.p2": "I ship in the open. The <strong>odere-pro</strong> stack centres on agentic-dev-kit — a Claude Code marketplace of plugins and agent teams for privacy, regulation, evals and delivery — and local-first agents like ocr-reader and the engineering digest that run on your own machine behind deterministic gates. As a founder, I turn agent-native tooling into products teams depend on — moving fast without trading away reliability.",
           "pill.agents": "AI Agents",
           "pill.plugins": "Claude Code Plugins",
           "pill.orchestration": "Multi-Agent Orchestration",
@@ -523,16 +485,12 @@
           "stat.streak": "Dagars GitHub-streak",
           "stat.projects": "Projekt med öppen källkod",
           "proj.title": "Utvalda projekt",
-          "proj.sub": "Verktyg med öppen källkod, AI-appar och guider för Software 3.0-eran.",
-          "proj.aws": "Förvandlar en funktionsbeskrivning till ett Well-Architected AWS-system — krav, arkitektur, IaC, kostnad, säkerhet, observerbarhet. En pipeline med 5 agenter, 6 MCP-servrar och 34 valideringsgrindar som förankrar varje beslut i aktuell AWS-dokumentation, så att resultatet är produktionsdugligt, inte hallucinerat.",
-          "proj.agentline": "En snabb, temabar statusrad som visar git, tokens, kontextfönster och hastighetsgränser i Claude Code med en blick — 38 widgetar, en live-TUI-editor, noll nätverk i den heta vägen. Publicerad på npm och installeras med ett kommando.",
-          "proj.calibration": "Behandlar din AI-kodningsuppsättning som ett system att trimma: en loop utvärdera → planera → kalibrera → omvärdera som hittar vad som är felkonfigurerat, åtgärdar det och bygger sedan upp efterlevnad — en hook, regel eller wrapper-skill — så att samma fel inte kan återkomma.",
-          "proj.wiki": "Förvandlar Karpathys LLM-läslista till en operabel, agentdriven kunskapsbas i Obsidian — en fyrlagers, hook-förstärkt agentstack med fleragentsorkestrering som håller varje genererad sida proveniensspårad och aktuell.",
-          "proj.marketplace": "Hela stackens hem — en Claude Code-marknad som distribuerar varje plugin jag släpper under @odere-pro. Lägg till den en gång, installera valfritt verktyg individuellt och bläddra i katalogen med live-sökning. Ett ekosystem, versionshanterat och underhållet.",
-          "proj.oop": "Granskar valfri kodbas på valfritt språk efter God Classes, anemiska modeller och Feature Envy, och levererar sedan grindade, testverifierade refaktoreringar mot GoF-mönster — utan att röra kod som inte klarar dina egna tester. Principbaserad detektering över en ordlista med 102 entiteter (45 lukter + 57 mönster).",
-          "proj.a11y": "94,8 % av de största webbplatserna klarar inte grundläggande tillgänglighet. Detta lägger ett AI-lager på vilken sida som helst i realtid — sex växlar (AI-alt-text, klarspråk, ljud, undertexter, översättning, AAA-kontrast) plus en skärmläsarsimulering — och lyfter en underkänd sida till WCAG AAA utan omdesign. Claude Vision + Web Speech, live-demo.",
-          "proj.inclusivity": "En artikel, alla målgrupper: AI omformar samma innehåll efter ålder, språk, kön och format på begäran, så att texten möter varje läsare där den är. En produkt byggd med Svelte 5 + Claude API, med live-demo.",
-          "proj.sdlc": "Spelboken bakom resten av detta arbete: en fältguide i 8 delar för att ta team från tillfällig AI-prompting till ett disciplinerat, produktionsdugligt agentiskt arbetsflöde — regler, kontext, verifiering, kostnadskontroll, teamstandarder. Inspirerad av Karpathys Software 3.0; läst på 11 språk.",
+          "proj.sub": "Agentverktyg med öppen källkod, lokala AI-appar och referenser för Software 3.0-eran.",
+          "proj.ocr": "Gör om vilket kontoutdrag som helst — CSV, Excel, PDF, skannade sidor, foton, MT940, OFX, CAMT.053 — till en verifierad standardrapport, helt offline. Kod läser det den kan, en lokal modell läser resten, och saldokontroller flaggar allt som inte går ihop. Python-bibliotek, CLI, REST-API och MCP-server; inget dokument lämnar din maskin.",
+          "proj.adk": "En Claude Code-marknad med sex plugins och två agentteam för arbete med AI-kodagenter: hooks som stoppar personuppgifter, regelefterlevnadskontroller, husregler och lintning, ett skydd för modellgatewayen, ett utvärderingskit och team-build — ett rollteam (PM, EM, utvecklare, QA, dataskyddsansvarig) som arbetar igenom en uppgiftsfil tills ingen uppgift är öppen.",
+          "proj.referral": "Läser en utkastremiss från allmänläkaren och patientjournalen och listar de uppgifter som mottagande enhet kräver men som remissen saknar — var och en med belägg. Regler i kod avgör vad som krävs; en lokal modell hittar exakta citat och kod verifierar varje citat. Läkaren bestämmer alltid. Endast syntetisk FHIR R4-data.",
+          "proj.digest": "En veckodigest med de 3–5 AI- och plattformsreleaser som spelar roll för ditt team. Läser RSS-flöden och GitHub-releaser, sållar bort hypen och skriver, kontrollerar och levererar sedan som Markdown, HTML, e-post eller Slack. Körs helt på lokal Ollama — flödestext behandlas som opålitlig, varje länk måste komma från ett insamlat objekt, 0 kr per körning.",
+          "proj.atlas": "En korslänkad referens på 448 sidor — 255 designmönster, 41 fallstudier, 45 risker, 36 principer och molnkapabiliteter — där varje sida besvarar samma frågor i samma ordning och länkar till sina grannar med typade relationer. Sök efter symptom, bläddra offline.",
           "search.placeholder": "Sök projekt…",
           "search.none": "Inga projekt matchar din sökning.",
           "link.repo": "Repositorium →",
@@ -540,7 +498,7 @@
           "about.title": "Om",
           "about.sub": "Från prototyp till produktion.",
           "about.p1": "Jag är en <strong>forward deployed AI-ingenjör</strong> — jag går in i problemet, tar agenter från prototyp till produktion och bygger de plugins, fleragentssystem och molninfrastruktur som håller dem tillförlitliga i skala. Den primära användaren är allt oftare en LLM, så jag designar för den: stabila kontrakt, dokumentation skriven för agenter och deterministiska grindar som håller oavsett om en människa eller en agent styr.",
-          "about.p2": "Jag bygger i det öppna. <strong>odere-pro</strong>-stacken sträcker sig från ett publicerat npm-CLI till en Claude Code-pluginmarknad — claude-aws-architect ensam kör 5 agenter, 6 MCP-servrar och 34 valideringsgrindar och förankrar varje påstående mot AWS-dokumentation. Som grundare förvandlar jag agentnativa verktyg till produkter som team litar på — snabbt, utan att tumma på tillförlitligheten.",
+          "about.p2": "Jag bygger i det öppna. <strong>odere-pro</strong>-stacken kretsar kring agentic-dev-kit — en Claude Code-marknad med plugins och agentteam för integritet, regelefterlevnad, utvärdering och leverans — och lokala agenter som ocr-reader och ingenjörsdigesten, som körs på din egen maskin bakom deterministiska grindar. Som grundare förvandlar jag agentnativa verktyg till produkter som team litar på — snabbt, utan att tumma på tillförlitligheten.",
           "pill.agents": "AI-agenter",
           "pill.plugins": "Claude Code-plugins",
           "pill.orchestration": "Fleragentsorkestrering",
