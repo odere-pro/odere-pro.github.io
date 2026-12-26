@@ -1,0 +1,43 @@
+---
+import Link from '@odere-pro/ui-components-kit-astro/Link.astro';
+import Section from '@odere-pro/ui-components-kit-astro/Section.astro';
+import { articles } from '../content/articles.ts';
+import { texts } from '../i18n/index.ts';
+import type { Locale } from '../i18n/locale.ts';
+import Site from '../layouts/Site.astro';
+import ArticleList from './ArticleList.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = texts[locale];
+const series = articles
+  .filter(({ part }) => part !== undefined)
+  .sort((a, b) => (a.part ?? 0) - (b.part ?? 0));
+const more = articles.filter(({ part }) => part === undefined);
+---
+
+<Site
+  locale={locale}
+  path="/writing/"
+  title={t.writing.title}
+  lead={t.writing.lead}
+  description={t.writing.description}
+>
+  <Section id="series" title={t.writing.series}>
+    <ArticleList articles={series} locale={locale} numbered />
+  </Section>
+  <Section id="more" title={t.writing.more}>
+    <ArticleList articles={more} locale={locale} />
+    <p class="follow">
+      <Link
+        href="https://medium.com/@odere.pub"
+        label={t.writing.medium}
+        external
+        externalHint={t.newTab}
+      />
+    </p>
+  </Section>
+</Site>

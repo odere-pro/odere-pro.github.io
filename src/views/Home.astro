@@ -1,0 +1,60 @@
+---
+import Link from '@odere-pro/ui-components-kit-astro/Link.astro';
+import Section from '@odere-pro/ui-components-kit-astro/Section.astro';
+import StatTiles from '@odere-pro/ui-components-kit-astro/StatTiles.astro';
+import { articles } from '../content/articles.ts';
+import { articleCount, componentCount } from '../content/profile.ts';
+import { groups, projects } from '../content/projects.ts';
+import { texts } from '../i18n/index.ts';
+import { type Locale, localePath } from '../i18n/locale.ts';
+import Site from '../layouts/Site.astro';
+import ArticleList from './ArticleList.astro';
+import Contact from './Contact.astro';
+import ProjectCard from './ProjectCard.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = texts[locale];
+const { stats } = t.home;
+---
+
+<Site locale={locale} path="/" title={t.role} lead={t.home.lead} description={t.home.description}>
+  <div class="stats">
+    <StatTiles
+      tiles={[
+        { name: stats.projects, value: String(projects.length), detail: stats.projectsDetail },
+        { name: stats.components, value: String(componentCount), detail: stats.componentsDetail },
+        { name: stats.articles, value: articleCount, detail: stats.articlesDetail },
+      ]}
+    />
+  </div>
+  <Section id="projects" title={t.home.projects}>
+    {
+      groups.map((group) => (
+        <div class="group">
+          <Section id={`projects-${group}`} title={t.groups[group]} level={3}>
+            <div class="cards">
+              {projects
+                .filter((project) => project.group === group)
+                .map((project) => (
+                  <ProjectCard project={project} locale={locale} />
+                ))}
+            </div>
+          </Section>
+        </div>
+      ))
+    }
+  </Section>
+  <Section id="writing" title={t.home.writing}>
+    <ArticleList articles={articles.slice(0, 3)} locale={locale} />
+    <p class="follow"><Link href={localePath(locale, '/writing/')} label={t.home.allWriting} /></p>
+  </Section>
+  <Section id="about" title={t.home.about}>
+    <p>{t.home.aboutText}</p>
+    <p><Link href={localePath(locale, '/about/')} label={t.home.aboutLink} /></p>
+  </Section>
+  <Contact locale={locale} />
+</Site>
