@@ -1,4 +1,5 @@
 import type { Localized } from '../i18n/locale.ts';
+import { storybook } from './profile.ts';
 
 export const groups = ['ai', 'systems', 'product'] as const;
 export type Group = (typeof groups)[number];
@@ -83,7 +84,7 @@ export const projects: Project[] = [
       sv: 'Mitt designsystem: tokens, teman och samma komponenter för Astro och Svelte, även delar för arbete med en agent. Varje paket innehåller fakta som en kodagent kan läsa. Den här sidan är byggd med det.',
     },
     links: [
-      { kind: 'storybook', href: 'https://odere-pro.github.io/ui-components-kit/astro/' },
+      { kind: 'storybook', href: storybook },
       { kind: 'npm', href: 'https://www.npmjs.com/package/@odere-pro/ui-components-kit-astro' },
       { kind: 'repository', href: 'https://github.com/odere-pro/ui-components-kit' },
     ],

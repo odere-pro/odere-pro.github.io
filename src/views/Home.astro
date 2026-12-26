@@ -3,7 +3,7 @@ import Link from '@odere-pro/ui-components-kit-astro/Link.astro';
 import Section from '@odere-pro/ui-components-kit-astro/Section.astro';
 import StatTiles from '@odere-pro/ui-components-kit-astro/StatTiles.astro';
 import { articles } from '../content/articles.ts';
-import { componentCount, published } from '../content/profile.ts';
+import { componentCount, published, storybook } from '../content/profile.ts';
 import { groups, projects } from '../content/projects.ts';
 import { texts } from '../i18n/index.ts';
 import { type Locale, localePath } from '../i18n/locale.ts';
@@ -36,6 +36,7 @@ const { stats } = t.home;
         { name: stats.components, value: String(componentCount), detail: stats.componentsDetail },
       ]}
     />
+    <p><Link href={storybook} label={stats.storybook} external externalHint={t.newTab} /></p>
   </div>
   <Section id="projects" title={t.home.projects}>
     {

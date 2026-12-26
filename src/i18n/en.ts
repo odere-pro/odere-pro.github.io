@@ -38,6 +38,7 @@ export const en = {
       projectsDetail: 'Open source, on GitHub',
       components: 'UI components',
       componentsDetail: 'In my design system. This site is built with it',
+      storybook: 'See the UI components in Storybook',
       agents: 'AI agents',
       agentsDetail: 'Ready to install, from planning to QA',
       marketplaces: 'Marketplaces',
