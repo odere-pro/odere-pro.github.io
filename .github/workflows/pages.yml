@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: odere-pro/ui-components-marketplace
-          ref: 9f27d9fcec7be24376a64c1b1a503d5eb8e1f129
+          ref: 7abcb19dd7f9a43b3a4a83b5ac3f7fc90bf8f095
           path: .marketplace
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
