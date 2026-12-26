@@ -3,7 +3,7 @@ import Link from '@odere-pro/ui-components-kit-astro/Link.astro';
 import Section from '@odere-pro/ui-components-kit-astro/Section.astro';
 import StatTiles from '@odere-pro/ui-components-kit-astro/StatTiles.astro';
 import { articles } from '../content/articles.ts';
-import { articleCount, componentCount } from '../content/profile.ts';
+import { componentCount, published } from '../content/profile.ts';
 import { groups, projects } from '../content/projects.ts';
 import { texts } from '../i18n/index.ts';
 import { type Locale, localePath } from '../i18n/locale.ts';
@@ -26,8 +26,14 @@ const { stats } = t.home;
     <StatTiles
       tiles={[
         { name: stats.projects, value: String(projects.length), detail: stats.projectsDetail },
+        { name: stats.agents, value: String(published.agents), detail: stats.agentsDetail },
+        {
+          name: stats.marketplaces,
+          value: String(published.marketplaces),
+          detail: stats.marketplacesDetail,
+        },
+        { name: stats.skills, value: String(published.skills), detail: stats.skillsDetail },
         { name: stats.components, value: String(componentCount), detail: stats.componentsDetail },
-        { name: stats.articles, value: articleCount, detail: stats.articlesDetail },
       ]}
     />
   </div>
