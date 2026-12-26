@@ -1,0 +1,32 @@
+---
+import Link from '@odere-pro/ui-components-kit-astro/Link.astro';
+import List from '@odere-pro/ui-components-kit-astro/List.astro';
+import type { Article } from '../content/articles.ts';
+import { texts } from '../i18n/index.ts';
+import { formatDate, type Locale } from '../i18n/locale.ts';
+
+interface Props {
+  articles: Article[];
+  locale: Locale;
+  numbered?: boolean;
+}
+
+const { articles, locale, numbered = false } = Astro.props;
+const t = texts[locale];
+---
+
+<List numbered={numbered} spread>
+  <Fragment slot="itemsContent">
+    {
+      articles.map(({ title, href, date }) => (
+        <li>
+          <Link href={href} label={title} external externalHint={t.newTab} hreflang="en" />
+          <br />
+          <time class="date" datetime={date}>
+            {formatDate(date, locale)}
+          </time>
+        </li>
+      ))
+    }
+  </Fragment>
+</List>

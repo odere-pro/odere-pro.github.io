@@ -1,0 +1,155 @@
+---
+import '@odere-pro/ui-components-kit-css/theme.css';
+import '../styles/site.css';
+import AppNav from '@odere-pro/ui-components-kit-astro/AppNav.astro';
+import Frame from '@odere-pro/ui-components-kit-astro/Frame.astro';
+import Link from '@odere-pro/ui-components-kit-astro/Link.astro';
+import ModeSwitch from '@odere-pro/ui-components-kit-astro/ModeSwitch.astro';
+import PageTitle from '@odere-pro/ui-components-kit-astro/PageTitle.astro';
+import SearchDialog from '@odere-pro/ui-components-kit-astro/SearchDialog.astro';
+import { mode } from '@odere-pro/ui-components-kit-core';
+import { articles } from '../content/articles.ts';
+import { profile } from '../content/profile.ts';
+import { projects } from '../content/projects.ts';
+import { texts } from '../i18n/index.ts';
+import { type Locale, localePath } from '../i18n/locale.ts';
+
+interface Props {
+  locale: Locale;
+  /** The address of the page in English, such as `/about/`. */
+  path: string;
+  title: string;
+  lead: string;
+  description: string;
+  /** The page has no address of its own, such as the page for an error. */
+  hidden?: boolean;
+}
+
+const { locale, path, title, lead, description, hidden = false } = Astro.props;
+const t = texts[locale];
+const other: Locale = locale === 'en' ? 'sv' : 'en';
+const otherName = { en: 'English', sv: 'Svenska' }[other];
+const home = localePath(locale, '/');
+const absolute = (address: string) => new URL(address, Astro.site).href;
+const url = absolute(localePath(locale, path));
+const image = absolute('/og-image.png');
+const pageTitle = `${profile.name} | ${title}`;
+
+const pages = [
+  { label: t.nav.work, path: '/', icon: 'code' },
+  { label: t.nav.writing, path: '/writing/', icon: 'document' },
+  { label: t.nav.about, path: '/about/', icon: 'person' },
+].map((page) => ({
+  label: page.label,
+  href: localePath(locale, page.path),
+  icon: page.icon,
+  current: !hidden && page.path === path,
+}));
+
+const results = [
+  {
+    label: t.home.projects,
+    items: projects.map(({ name, stack }) => ({
+      label: name,
+      href: `${home}#${name}`,
+      icon: 'code',
+      context: stack.join(', '),
+    })),
+  },
+  {
+    label: t.nav.writing,
+    items: articles.map(({ title: label, href }) => ({ label, href, icon: 'document' })),
+  },
+];
+
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: profile.name,
+  alternateName: profile.handle,
+  url: absolute('/'),
+  jobTitle: t.role,
+  description: t.home.description,
+  knowsAbout: [
+    'Applied AI',
+    'AI agents',
+    'Local-first AI',
+    'LLM evaluation',
+    'Claude Code plugins',
+    'Model Context Protocol',
+    'Design systems',
+    'TypeScript',
+    'Python',
+  ],
+  sameAs: profile.links.map(({ href }) => href),
+};
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content={profile.name} />
+    {
+      hidden ? (
+        <meta name="robots" content="noindex" />
+      ) : (
+        <>
+          <meta name="robots" content="index, follow, max-image-preview:large" />
+          <link rel="canonical" href={url} />
+          <link rel="alternate" hreflang="en" href={absolute(path)} />
+          <link rel="alternate" hreflang="sv" href={absolute(localePath('sv', path))} />
+          <link rel="alternate" hreflang="x-default" href={absolute(path)} />
+          <meta property="og:url" content={url} />
+        </>
+      )
+    }
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={profile.name} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:alt" content={`${profile.name}, ${texts.en.role}`} />
+    <meta property="og:locale" content={locale === 'en' ? 'en_US' : 'sv_SE'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline set:html={mode.prePaint} />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(person)} />
+  </head>
+  <body>
+    <Frame leftLabel={t.nav.label} skipLabel={t.nav.skip}>
+      <AppNav
+        slot="left"
+        label={t.nav.label}
+        appName={profile.name}
+        menuLabel={t.nav.menu}
+        items={pages}
+      />
+      <div slot="left" class="controls">
+        <SearchDialog
+          label={t.search.label}
+          fieldLabel={t.search.field}
+          closeLabel={t.search.close}
+          resultsLabel={t.search.results}
+          count={t.search.count}
+          emptyText={t.search.empty}
+          controlKey="Ctrl"
+          groups={results}
+        />
+        <ModeSwitch {...t.mode} />
+        <Link
+          href={localePath(other, path)}
+          label={other.toUpperCase()}
+          aria-label={`${other.toUpperCase()}, ${otherName}`}
+          hreflang={other}
+          lang={other}
+        />
+      </div>
+      <PageTitle slot="header" title={title} lead={lead} />
+      <slot />
+    </Frame>
+  </body>
+</html>

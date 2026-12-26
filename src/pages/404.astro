@@ -1,0 +1,18 @@
+---
+import Link from '@odere-pro/ui-components-kit-astro/Link.astro';
+import { texts } from '../i18n/index.ts';
+import Site from '../layouts/Site.astro';
+
+const t = texts.en;
+---
+
+<Site
+  locale="en"
+  path="/"
+  title={t.notFound.title}
+  lead={t.notFound.lead}
+  description={t.notFound.lead}
+  hidden
+>
+  <p><Link href="/" label={t.notFound.back} /></p>
+</Site>

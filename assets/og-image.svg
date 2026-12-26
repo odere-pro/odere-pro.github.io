@@ -1,0 +1,22 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="seal" cx="78%" cy="38%" r="55%">
+      <stop offset="0" stop-color="#d96629" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#d96629" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ink" cx="18%" cy="25%" r="55%">
+      <stop offset="0" stop-color="#f5f5f5" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#f5f5f5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#171717"/>
+  <rect width="1200" height="630" fill="url(#ink)"/>
+  <rect width="1200" height="630" fill="url(#seal)"/>
+  <g font-family="Geist, Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="80" y="130" font-size="30" font-weight="500" fill="#f5f5f5">Oleksandr Derechei</text>
+    <text x="74" y="320" font-size="110" font-weight="300" letter-spacing="-4" fill="#f5f5f5">Applied AI Engineer</text>
+    <text x="80" y="395" font-size="36" font-weight="300" fill="#b4b4b4">I think in systems and in products.</text>
+    <rect x="80" y="510" width="1040" height="1" fill="#444444"/>
+    <text x="80" y="562" font-size="26" fill="#b4b4b4">odere-pro.github.io</text>
+  </g>
+</svg>

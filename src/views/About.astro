@@ -1,0 +1,34 @@
+---
+import Section from '@odere-pro/ui-components-kit-astro/Section.astro';
+import { groups } from '../content/projects.ts';
+import { texts } from '../i18n/index.ts';
+import type { Locale } from '../i18n/locale.ts';
+import Site from '../layouts/Site.astro';
+import Contact from './Contact.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = texts[locale];
+---
+
+<Site
+  locale={locale}
+  path="/about/"
+  title={t.about.title}
+  lead={t.about.lead}
+  description={t.about.description}
+>
+  {
+    groups.map((group) => (
+      <Section id={`about-${group}`} title={t.about[group].title}>
+        {t.about[group].text.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
+      </Section>
+    ))
+  }
+  <Contact locale={locale} />
+</Site>

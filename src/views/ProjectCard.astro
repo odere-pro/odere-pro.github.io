@@ -1,0 +1,40 @@
+---
+import Card from '@odere-pro/ui-components-kit-astro/Card.astro';
+import Link from '@odere-pro/ui-components-kit-astro/Link.astro';
+import type { Project } from '../content/projects.ts';
+import { texts } from '../i18n/index.ts';
+import type { Locale } from '../i18n/locale.ts';
+
+interface Props {
+  project: Project;
+  locale: Locale;
+}
+
+const { project, locale } = Astro.props;
+const t = texts[locale];
+
+// The search links to the card. With no `tabindex`, the kit scrolls smoothly to the target,
+// and the browser then drops the jump when the page loads.
+---
+
+<Card
+  id={project.name}
+  tabindex={-1}
+  title={project.name}
+  label={project.stack.join(' · ')}
+  text={project.text[locale]}
+  level={4}
+>
+  <Fragment slot="actions">
+    {
+      project.links.map(({ kind, href }) => (
+        <Link
+          href={href}
+          label={t.links[kind]}
+          aria-label={`${t.links[kind]}: ${project.name} ${t.newTab}`}
+          external
+        />
+      ))
+    }
+  </Fragment>
+</Card>
