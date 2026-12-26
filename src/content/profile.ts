@@ -11,5 +11,7 @@ export const profile = {
 /** The number of components in the installed version of ui-components-kit. A test checks it. */
 export const componentCount = 66;
 
-/** The Medium feed gives only the last 10 articles, and there are more. */
-export const articleCount = '10+';
+// What the marketplaces agentic-dev-kit and ui-components-marketplace publish.
+// Count again after a release: plugins/*/agents/*.md and plugins/*/skills/*/SKILL.md.
+// Counted on 2026-12-26: 13 + 0 agents, 26 + 28 skills.
+export const published = { marketplaces: 2, agents: 13, skills: 54 };
