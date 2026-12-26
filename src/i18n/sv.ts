@@ -40,6 +40,7 @@ export const sv: Texts = {
       projectsDetail: 'Öppen källkod, på GitHub',
       components: 'UI-komponenter',
       componentsDetail: 'I mitt designsystem. Den här sidan är byggd med det',
+      storybook: 'Se UI-komponenterna i Storybook',
       agents: 'AI-agenter',
       agentsDetail: 'Redo att installera, från planering till QA',
       marketplaces: 'Marknadsplatser',

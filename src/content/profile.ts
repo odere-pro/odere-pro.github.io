@@ -8,6 +8,9 @@ export const profile = {
   ],
 } as const;
 
+/** The published Storybook of ui-components-kit. */
+export const storybook = 'https://odere-pro.github.io/ui-components-kit/svelte/';
+
 /** The number of components in the installed version of ui-components-kit. A test checks it. */
 export const componentCount = 66;
 
